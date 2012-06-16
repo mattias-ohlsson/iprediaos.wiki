@@ -1,12 +1,12 @@
 Welcome to the iprediaos wiki!
 
 
-### Kickstarts ###
+## Kickstarts ##
 
-## include structure ##
+### include structure ###
 
 * iprediaos-live-base.ks
 
-** iprediaos-livecd-desktop.ks
+* * iprediaos-livecd-desktop.ks
 
-** iprediaos-livecd-lxde.ks
+* * iprediaos-livecd-lxde.ks
