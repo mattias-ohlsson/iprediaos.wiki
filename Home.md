@@ -5,6 +5,12 @@ Welcome to the iprediaos wiki!
 
 ### include structure ###
 
-* iprediaos-live-base.ks
-* * iprediaos-livecd-desktop.ks
-* * iprediaos-livecd-lxde.ks
+* iprediaos-livecd-desktop.ks
+
+* * iprediaos-live-base.ks
+
+* * iprediaos-live-desktop.ks
+
+* iprediaos-livecd-lxde.ks
+
+* * iprediaos-live-base.ks
