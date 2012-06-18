@@ -1,16 +1,8 @@
 Welcome to the iprediaos wiki!
 
 
-## Kickstarts ##
+## Packaging ##
 
-### include structure ###
+### Preparing your system ###
 
-* iprediaos-livecd-desktop.ks
-
-* * iprediaos-live-base.ks
-
-* * iprediaos-live-desktop.ks
-
-* iprediaos-livecd-lxde.ks
-
-* * iprediaos-live-base.ks
+[fedoraproject.org/wiki/How_to_create_an_RPM_package#Preparing_your_system](http://fedoraproject.org/wiki/How_to_create_an_RPM_package#Preparing_your_system)
