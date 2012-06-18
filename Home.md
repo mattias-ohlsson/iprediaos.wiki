@@ -27,3 +27,9 @@ Copy fedora-17-i386 and replace fc17:
 Example: 
 
      mock -r iprediaos-1-i386 rebuild SRPMS/*.rpm --resultdir=iprediaos-repo/i386/
+
+### Build from spec ###
+
+Example: 
+
+    mock --spec /path/to/spec
