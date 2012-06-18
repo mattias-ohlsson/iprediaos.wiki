@@ -13,8 +13,16 @@ Welcome to the iprediaos wiki!
 
 [fedoraproject.org/wiki/Projects/Mock#Setup](http://fedoraproject.org/wiki/Projects/Mock#Setup)
 
+#### Create config for IprediaOS ####
+
+Copy fedora-17-i386 and replace fc17:
+
+    su -
+    cp /etc/mock/fedora-17-i386.cfg /etc/mock/iprediaos-1-i386.cfg
+    echo "config_opts['macros']['%dist'] = 'ipos1'" >> /etc/mock/iprediaos-1-i386.cfg
+
 ### Build from source rpm ###
 
 Example: 
 
-     mock -r fedora-17-i386 rebuild SRPMS/*.rpm --resultdir=iprediaos-repo/i386/
+     mock -r iprediaos-1-i386 rebuild SRPMS/*.rpm --resultdir=iprediaos-repo/i386/
