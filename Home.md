@@ -25,6 +25,7 @@ Copy fedora-17-i386 and replace fc17:
 Add iprediaos repo to config file
 
     `su -c 'vi /etc/mock/iprediaos-1-i386.cfg'`
+
 > [iprediaos]
 > name=iprediaos
 > failovermethod=priority
