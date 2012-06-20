@@ -22,14 +22,13 @@ Copy fedora-17-i386 and replace fc17:
     cp /etc/mock/fedora-17-i386.cfg /etc/mock/iprediaos-1-i386.cfg
     echo "config_opts['macros']['%dist'] = 'ipos1'" >> /etc/mock/iprediaos-1-i386.cfg
 
-Add iprediaos repo to config file
+Add iprediaos repo to config file # repo section
 
-    `su -c 'vi /etc/mock/iprediaos-1-i386.cfg'`
-
-> [iprediaos]
-> name=iprediaos
-> failovermethod=priority
-> baseurl=http://download.ipredia.org/pub/iprediaos/linux/releases/1/Everything/i386/os/
+    su -c 'vi /etc/mock/iprediaos-1-i386.cfg'
+    [iprediaos]
+    name=iprediaos
+    failovermethod=priority
+    baseurl=http://download.ipredia.org/pub/iprediaos/linux/releases/1/Everything/i386/os/
 
 ### Build from source rpm ###
 
