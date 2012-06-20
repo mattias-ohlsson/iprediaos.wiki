@@ -16,11 +16,14 @@ Create only source packages (`rpmbuild -bs SPECS/foobar.spec`).
 
 #### Create config for IprediaOS ####
 
-Copy fedora-17-i386 and replace fc17:
+Copy fedora-17-i386 and rebrand for iprediaos:
 
     su -
     cp /etc/mock/fedora-17-i386.cfg /etc/mock/iprediaos-1-i386.cfg
     echo "config_opts['macros']['%dist'] = 'ipos1'" >> /etc/mock/iprediaos-1-i386.cfg
+
+    # Change config_opts['root']
+    sed -i "s:['root'] = 'fedora-17-i386':['root'] = 'iprediaos-1-i386':g" /etc/mock/iprediaos-1-i386.cfg
 
 Add iprediaos repo to config file # repo section
 
