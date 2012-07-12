@@ -1,5 +1,12 @@
 Welcome to the iprediaos wiki!
 
+## Signing ##
+
+### ISO ###
+
+#### Sign ISO checksums
+    gpg --clearsign --digest-algo SHA256 *-CHECKSUM
+
 ## Packaging ##
 
 ### Preparing your system ###
