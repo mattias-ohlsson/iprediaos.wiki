@@ -4,8 +4,15 @@ Welcome to the iprediaos wiki!
 
 ### ISO ###
 
-#### Sign ISO checksums
-    gpg --clearsign --digest-algo SHA256 *-CHECKSUM
+#### Sign ISO checksums ####
+
+Single file: 
+
+    gpg --clearsign --digest-algo SHA256 #file#-CHECKSUM
+
+Multiple files:
+
+    for i in $( ls *-CHECKSUM ); do gpg --clearsign --digest-algo SHA256 $i ; done
 
 ## Packaging ##
 
