@@ -4,7 +4,7 @@
 
 We do not want to track i2p users. Add this immediately before the closing </head> in modules/system/html.tpl.php (Of course, this is not right):
 
-    <?php if( strpos($_SERVER['HTTP_USER_AGENT'], 'MYOB') !== false ) { ?>
+    <?php if( strpos($_SERVER['HTTP_USER_AGENT'], 'MYOB') !== true ) { ?>
     <script type="text/javascript">
     
       var _gaq = _gaq || [];
