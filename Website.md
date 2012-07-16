@@ -1,6 +1,7 @@
 ## I2P Stats ##
 
 [ipredia.i2p](http://i2p.to/frame.php?page=info&host=ipredia.i2p)
+
 [download.ipredia.i2p](http://i2p.to/frame.php?page=info&host=download.ipredia.i2p)
 
 ## Main site ##
