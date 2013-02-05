@@ -1,5 +1,7 @@
 Welcome to the iprediaos wiki!
 
+# Release #
+
 ## Signing ##
 
 ### ISO ###
@@ -13,6 +15,14 @@ Single file:
 Multiple files:
 
     for i in $( ls *-CHECKSUM ); do gpg --clearsign --digest-algo SHA256 $i ; done
+
+## Torrent ##
+
+### Create torrents ###
+
+    mktorrent -a 'udp://tracker1:80' -a 'udp://tracker2:80' -a 'udp://tracker3:80' -a 'udp://tracker4:80' --comment="IprediaOS - ipredia.org" IprediaOS-[ver]-[arch]-Live-[type]-[lang]
+
+# Dev #
 
 ## Packaging ##
 
