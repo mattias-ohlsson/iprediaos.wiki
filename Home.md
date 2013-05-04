@@ -73,3 +73,15 @@ Example:
 Example: 
 
     mock --spec /path/to/spec
+
+## Infrastructure
+
+### BitTorrent Tracker
+
+#### URL
+
+http://torrent.ipredia.org/announce
+
+#### Software 
+
+Bitstorm http://stormhub.org/tracker/
