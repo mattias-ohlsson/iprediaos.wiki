@@ -26,7 +26,7 @@ Multiple files:
 
 ... or (create *.torrent for every IprediaOS folder): 
 
-    ls | grep IprediaOS | xargs mktorrent -a 'http://torrent.ipredia.org/announce' --comment="IprediaOS - ipredia.org"
+    ls | grep IprediaOS | xargs -L 1 mktorrent -a 'http://torrent.ipredia.org/announce' --comment="IprediaOS - ipredia.org"
 
 #### Backup tracker example
     mktorrent -a 'udp://tracker1:80' -a 'udp://tracker2:80' -a 'udp://tracker3:80' -a 'udp://tracker4:80' --comment="IprediaOS - ipredia.org" IprediaOS-[ver]-[arch]-Live-[type]-[lang]
