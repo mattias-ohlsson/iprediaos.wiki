@@ -96,3 +96,7 @@ Bitstorm http://stormhub.org/tracker/
     cd announce/
     wget http://stormhub.org/tracker/source.txt
     mv source.txt index.php
+    # Change db path
+    sed -i 's|/dev/shm/Bittorrent.Peers|peers.db|g' index.php
+    # Add support for reverse proxy
+    sed -i 's|REMOTE_ADDR|HTTP_X_FORWARDED_FOR|g' index.php
