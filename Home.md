@@ -89,3 +89,10 @@ http://torrent.ipredia.org/announce
 #### Software 
 
 Bitstorm http://stormhub.org/tracker/
+
+##### Install
+
+    mkdir announce
+    cd announce/
+    wget http://stormhub.org/tracker/source.txt
+    mv source.txt index.php
