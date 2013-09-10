@@ -100,3 +100,5 @@ Bitstorm http://stormhub.org/tracker/
     sed -i 's|/dev/shm/Bittorrent.Peers|peers.db|g' index.php
     # Add support for reverse proxy
     sed -i 's|REMOTE_ADDR|HTTP_X_FORWARDED_FOR|g' index.php
+    # Redirect to main torrent page
+    sed -i 's|./ui.php|http://torrent.ipredia.org|g' index.php
