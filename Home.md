@@ -33,6 +33,13 @@ Multiple files:
 
 # Dev #
 
+## Mirror upstream
+
+### Rawhide
+
+    mkdir -p /var/www/html/pub/fedora/linux/development/rawhide/i386/os/Packages/
+    rsync -vaH --exclude-from=${EXCLUDES} --numeric-ids --delete --delete-after --delay-updates rsync://mirrors.kernel.org/fedora-enchilada/linux/development/rawhide/i386/os/Packages/ /var/www/html/pub/fedora/linux/development/rawhide/i386/os/Packages/
+
 ## Packaging ##
 
 ### Preparing your system ###
