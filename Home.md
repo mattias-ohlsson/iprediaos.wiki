@@ -99,6 +99,12 @@ Bitstorm http://stormhub.org/tracker/
 
 ##### Install
 
+Fake scrape:
+
+    touch scrape
+
+Install tracker:
+
     mkdir announce
     cd announce/
     wget http://stormhub.org/tracker/source.txt
